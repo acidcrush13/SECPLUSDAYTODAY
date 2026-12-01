@@ -102,5 +102,20 @@ sqlmap --url="https://127.0.0.1/mutillidae/src/index.php?page=user-info.php&user
 
 
 http://208.8.8.133/otrs/customer.pl
-
+user1
+C1sc0123
 -------
+http://208.8.8.133/otrs/index.pl
+admin
+C1sc0123
+
+
+------------
+
+Assignment
+
+1. securecrt
+2. vmwareworkstation
+3. ir-elastikcs
+4. learn linux
+
