@@ -1,0 +1,85 @@
+
+config t
+username afallore privilege 15 secret pass
+line vty 0 14
+login local
+end
+
+public key
+
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAAAgQCMdMJQzJdgI4HB/1FebBplyBPcZcBOFYLIDae+MoyB
+0hvjModBwjBMysQ5Evb8ObaOleCutr0+nHM1BNdafMeQ+yhPw5G6HLul8I/HBzl8sRpU26CAeHHtRId5
+5vA+Dv+eXwnqWHejBvJJ2kjUCTf668kBHL3dmkLN5UDovBY8vw==  
+
+----------
+
+kali
+
+sudo yersenia -G
+
+
+  10    843d.c62b.b678    DYNAMIC     Fa0/4
+  50    001a.0706.c2fe    DYNAMIC     Fa0/6
+  50    001a.0709.4929    DYNAMIC     Fa0/8
+
+
+
+
+   1    204c.9e6c.e263    DYNAMIC     Fa0/5
+   1    ccd8.c1fb.04e9    DYNAMIC     Fa0/7
+---------
+
+
+conf t
+ default int dot11radio 0
+ default interface gigabitEthernet 0
+hostname ap
+ dot11 ssid SECPLUS41-AFALLORE
+ authentication open
+ authentication key-management wpa
+ wpa-psk ascii C1sc0123
+ guest-mode
+int dot11radio 0
+ no shut
+ channel 13
+ encryption mode ciphers tkip
+ ssid SECPLUS41-AFALLORE
+ bridge-group 1
+end
+
+
+------------------
+
+Welcome to AFallor Cyber Security hotline:
+press 1 for incident responce
+press 2 for threat management
+press 3 for vulneribility and pentest
+
+
+
+
+#dial-peer voice 41 Voip
+# destination-pattern 41..
+# session target ipv4:10.41.100.8
+# codec g711ULAW
+
+
+
+configure terminal
+ !dial-peer voice 41 Voip
+ !destination-pattern 41..
+ !session target ipv4:10.41.100.8
+ !codec g711ULAW
+
+
+
+
+
+
+config t
+int gi 0/0/1
+ip ospf authentication message-digest
+ip ospf message-digest-key 1 md5 Welcome123
+shut
+no shut
+end
