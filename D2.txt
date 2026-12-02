@@ -13,3 +13,53 @@ kali
 # set rhosts 20.8.8.133
 # set user_file /home/kali/Desktop/username
 # set pass_file /home/kali/Desktop/pass
+# set stop_on_success true
+# set verbose true
+# show options
+
+# exploit
+
+-----------
+ir elastic
+
+sudo dns -y install fail2ban
+sudo systemctl enable --now fail2ban
+fail2ban-client status
+fail2ban-client status sshd
+sudo nano /etc/fail2ban/jail.local
+
+
+---------
+sudo nano /etc/fail2ban/jail.local
+
+enable = true
+port = ssh
+logpath = /var/log/secure
+maxretry = 5
+bantime = 300
+findtime = 50
+action = firewallcmd-allports
+
+# sudo systemctl restart file2ban
+
+
+---------------------------------
+
+
+kali
+
+cd /home/kali/penthbox-1.8
+
+
+
+
+------------------
+
+https://github.com/Rivanyte/DNS-config
+
+
+
+
+
+
+-
